@@ -12,6 +12,6 @@ Front end Testing using Selenium Webdriver using below components
 * Jenkins - Cucumber Results Integration
 * Extent Report
 * Log4j
-* Excel Integrations
+* Excel Integration
 * Global Data Property File Integration
 * Data Provider
